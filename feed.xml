@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Mon, 02 Nov 2026 20:42:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:29:25 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2138,6 +2138,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-03.mp3" length="7824909" type="audio/mpeg"/>
       <pubDate>Tue, 03 Nov 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-11-03.jpg"/>
+    </item>
+    <item>
+      <title>2026-11-29 AIニュース</title>
+      <description>本日のトピック:
+1. 政府が目視や検査のAI代替へ規制見直し「5原則」を提示
+2. OpenAIがAppleを反訴、「ベンダーへの不当な圧力」を非難
+3. AIラボが世界的な混乱を引き起こす可能性のある「爆弾」級の発見を隠していると専門家が警告
+4. AIエージェントは1つのアプリではない、『推論・ループ・アクション・状態』――なぜ分けて設計すべきなのか？
+5. PwCが8万5000人に「批判的思考力」認定を課す</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-29.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-29.mp3" length="8059845" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-11-29.jpg"/>
     </item>
   </channel>
 </rss>
