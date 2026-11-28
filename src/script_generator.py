@@ -27,7 +27,7 @@ PROMPT_TEMPLATE = """あなたはポッドキャスト「AI What's Up News」の
 1. オープニング: 「おはようございます、AI What's Up Newsです」で始める
 2. 本編: 重要度の高い記事から順に紹介、明るく活発な対話
 3. クロージング: 「それではまた明日、よい一日を」で締める
-
+{notice_section}
 ## 掛け合いのスタイル（最重要）
 - **必ず敬語（です・ます調）を維持**: タメ口・崩れた語尾（「〜だよね」「〜じゃん」「〜なんだよねー」「〜だよなー」等）は絶対禁止
 - **感嘆語にバリエーション**: 「うわ〜」「へぇ〜」「マジですか」「ええっ」「すごっ」「やばいですね」「驚きですね」「ええ」「なるほど」等を多用し、ワンパターン化を避ける
@@ -158,8 +158,18 @@ def generate_script(articles: list[dict], model: str) -> str:
     )
 
     today = today_jst().strftime("%Y年%m月%d日")
+    # 臨時のお知らせ（配信休止のお詫び等）。手動実行時に環境変数で渡す。
+    notice = os.environ.get("EPISODE_NOTICE", "").strip()
+    notice_section = (
+        "\n## 臨時のお知らせ（必須）\n"
+        "オープニングの挨拶の直後、本編に入る前に、ホスト2人で次の内容をリスナーに丁寧に伝えること"
+        "（内容を省略・改変しない。敬語で、明るさは保ちつつ誠実に）:\n"
+        f"{notice}\n"
+        if notice else ""
+    )
     prompt = PROMPT_TEMPLATE.format(
         date=today,
+        notice_section=notice_section,
         articles_text=_format_articles(articles),
     )
 
