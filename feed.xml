@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:29:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:42:28 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2151,6 +2151,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-29.mp3" length="8059845" type="audio/mpeg"/>
       <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-11-29.jpg"/>
+    </item>
+    <item>
+      <title>2026-11-30 AIニュース</title>
+      <description>本日のトピック:
+1. 【47都道府県の教育委員会を調査】学校向けの生成AIの指針、公式サイトで本文を確認できたのは9団体（19.1%）
+2. 【資料を無料公開】「Gemini（Google Workspace）業務プロンプト集 50」を公開
+3. 日経ウーマン「ウーマン・オブ・ザ・イヤー2027」を発表 大賞は、日本発「フィジカルAI」の社会実装を牽引した安川電機の久保田由美恵氏
+4. MetaのAIチップには投資家が監査できるフリート表が必要だ
+5. 今年のホリデーシーズンに電子機器がこれほど高価な理由</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-30.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-30.mp3" length="7619037" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-11-30.jpg"/>
     </item>
   </channel>
 </rss>
