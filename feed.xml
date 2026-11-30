@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:42:00 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2164,6 +2164,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-11-30.mp3" length="7619037" type="audio/mpeg"/>
       <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-11-30.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-01 AIニュース</title>
+      <description>本日のトピック:
+1. AIによる暗号解読の懸念広がる
+2. MCP仕様、年2回の定期アップデートへ
+3. AMD製GPU向け最適化版「llama.cpp」登場
+4. 「ATOK Passport」にローカルAI搭載へ
+5. AIのプライバシー保護機能の継続的な証明</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-01.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-01.mp3" length="7341645" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-01.jpg"/>
     </item>
   </channel>
 </rss>
