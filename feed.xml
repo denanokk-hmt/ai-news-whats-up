@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:42:48 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2177,6 +2177,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-01.mp3" length="7341645" type="audio/mpeg"/>
       <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-01.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-02 AIニュース</title>
+      <description>本日のトピック:
+1. Sakana AI、防衛・インテリジェンス領域に特化した子会社を設立
+2. Anthropicが次世代AIモデルの開発を延期、Amodei CEOがAI規制法案を呼びかけ
+3. Amazon、Trainiumチップ上で毎秒最大2,200トークンで動作するオープンウェイトAIモデル「Ergo」を発表
+4. さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表
+5. 日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-02.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-02.mp3" length="5812389" type="audio/mpeg"/>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-02.jpg"/>
     </item>
   </channel>
 </rss>
