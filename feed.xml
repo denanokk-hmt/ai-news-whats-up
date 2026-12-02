@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:42:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:42:48 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2190,6 +2190,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-02.mp3" length="5812389" type="audio/mpeg"/>
       <pubDate>Wed, 02 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-02.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-03 AIニュース</title>
+      <description>本日のトピック:
+1. ［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル
+2. OpenAIのサム・アルトマンCEOが「高性能なAIがどこまで賢くなれるかは人類が決める必要がある」「AI開発の共通の限界を設ける必要がある」との声明を発表
+3. Anthropicが次世代AIのトレーニングを6週間以上延期、ダリオ・アモデイCEOが「AIを安全に開発するための5つの重要原則」を提示
+4. Amazonが初のオープンウェイトモデル「Ergo」をリリース、企業のデータを保護
+5. ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-03.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-03.mp3" length="7388157" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-03.jpg"/>
     </item>
   </channel>
 </rss>
