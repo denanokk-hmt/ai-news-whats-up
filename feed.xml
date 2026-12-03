@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:42:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:42:21 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2203,6 +2203,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-03.mp3" length="7388157" type="audio/mpeg"/>
       <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-03.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-04 AIニュース</title>
+      <description>本日のトピック:
+1. OpenAI、常時稼働AIエージェント「Dots」をChatGPT Plusユーザーに提供開始
+2. Google、音声モデル「Gemini 4 Live」等を発表、競合の3分の1の価格設定
+3. NSAがAIによる暗号解読の発見を警告、量子コンピュータ不要の脅威か
+4. OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放 機能も強化
+5. バーニー・サンダース議員、AIを「国家非常事態」と宣言し議会に対応を求める</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-04.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-04.mp3" length="8402181" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-04.jpg"/>
     </item>
   </channel>
 </rss>
