@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:41:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:43:35 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2242,6 +2242,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-06.mp3" length="6401469" type="audio/mpeg"/>
       <pubDate>Sun, 06 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-06.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-07 AIニュース</title>
+      <description>本日のトピック:
+1. AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し
+2. OpenAIとAnthropic、新たに発見された暗号技術の脆弱性は「直ちに脅威となるものではない」と発表
+3. 暗号技術の最近の進展に関するOpenAIとAnthropicの共同声明
+4. Mistralが車両衝突シミュレーションAI「Crashtral」を発表
+5. 1つの「自信満々な間違った回答」が従業員をAIから遠ざける。あるVCがそのリスクを回避してClaudeを導入した方法</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-07.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-07.mp3" length="6728565" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-07.jpg"/>
     </item>
   </channel>
 </rss>
