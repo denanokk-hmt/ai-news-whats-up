@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:43:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:43:18 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2255,6 +2255,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-07.mp3" length="6728565" type="audio/mpeg"/>
       <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-07.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-08 AIニュース</title>
+      <description>本日のトピック:
+1. AIエージェントが自身のワークフローを書き換える時代、1回限りの安全審査では不十分
+2. WebP画像は黒塗りで隠した文字の情報が画像全体に残ってしまう可能性がある
+3. 死の谷に陥らないためのPoC（概念実証）の進め方 前編
+4. GPUを買い集めるだけでは勝てない、AIファクトリー投資の新たな主戦場
+5. Vibe-codingスタートアップのAnything、評価額1億ドル到達から1年でAIアプリビルダーを閉鎖</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-08.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-08.mp3" length="7420677" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-08.jpg"/>
     </item>
   </channel>
 </rss>
