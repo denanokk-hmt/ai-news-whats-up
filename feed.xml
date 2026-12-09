@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:45:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:42:32 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2281,6 +2281,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-09.mp3" length="7766733" type="audio/mpeg"/>
       <pubDate>Wed, 09 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-09.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-10 AIニュース</title>
+      <description>本日のトピック:
+1. オープンAI科学トップ、異例の「指標公開」の裏にある強烈な危機感
+2. ニューヨーク・タイムズ、著作権侵害でSpaceXAIを提訴
+3. 人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌
+4. PFN、80億パラメーター版「PLaMo 3 Translate」APIを提供開始
+5. AIの安全性スコアはモデルが社内規定に従うかの指標にはならない</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-10.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-10.mp3" length="8105877" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-10.jpg"/>
     </item>
   </channel>
 </rss>
