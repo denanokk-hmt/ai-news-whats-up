@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:42:41 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2333,6 +2333,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-13.mp3" length="8438901" type="audio/mpeg"/>
       <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-13.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-14 AIニュース</title>
+      <description>本日のトピック:
+1. 元OpenAIとAnthropicの安全担当者が議員にAI規制を働きかけ
+2. OpenAIの収益成長が大幅に減速との報道
+3. 退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」
+4. 日経平均2,249円安。「AI不安」で何が起きた？
+5. ハイブリッドLLM構想：24GBのMac miniで79秒待った金融系SEが、128GBで『手元に置く仕事』を決める</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-14.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-14.mp3" length="8173893" type="audio/mpeg"/>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-14.jpg"/>
     </item>
   </channel>
 </rss>
