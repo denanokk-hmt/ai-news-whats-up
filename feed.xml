@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:42:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:41:46 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2346,6 +2346,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-14.mp3" length="8173893" type="audio/mpeg"/>
       <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-14.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-15 AIニュース</title>
+      <description>本日のトピック:
+1. Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開
+2. Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開
+3. Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止
+4. 退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」
+5. Claudeユーザーの最大の要望は「AIの安全性」</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-15.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-15.mp3" length="6772701" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-15.jpg"/>
     </item>
   </channel>
 </rss>
