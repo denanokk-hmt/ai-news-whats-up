@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:41:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:43:26 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2359,6 +2359,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-15.mp3" length="6772701" type="audio/mpeg"/>
       <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-15.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-16 AIニュース</title>
+      <description>本日のトピック:
+1. AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中
+2. OpenAIがAIで数学の難問「ABC予想」などを証明したとする論文を公開
+3. わずか9ヵ月で開発されたOpenAI独自チップ「Jalapeno」の衝撃
+4. AI主導のハッキングの新たな波が米政府の数十のウェブサイトを直撃
+5. OpenAIのSkydiveは高速な音声制御によるコンピュータ操作を提供する</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-16.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-16.mp3" length="6512901" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-16.jpg"/>
     </item>
   </channel>
 </rss>
