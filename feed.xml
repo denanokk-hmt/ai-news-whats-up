@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:43:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:43:18 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2372,6 +2372,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-16.mp3" length="6512901" type="audio/mpeg"/>
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-16.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-17 AIニュース</title>
+      <description>本日のトピック:
+1. 新たなサイバー攻撃がコーディングエージェントを標的に
+2. Google、48時間で100以上の深刻な脆弱性を発見したサイバーセキュリティAIモデル「Gemini Titanium」を発表
+3. アンチウイルスが隔離した後もマルウェアを配信し続けたソフトウェアアップデーター、MicrosoftはAIエージェントの悪用を疑う
+4. 人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場
+5. サイバー攻撃を行うAIを「テトリス」や「ブロック崩し」に熱中させて妨害できることが判明</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-17.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-17.mp3" length="7439925" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-17.jpg"/>
     </item>
   </channel>
 </rss>
