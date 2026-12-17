@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:43:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:44:46 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2385,6 +2385,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-17.mp3" length="7439925" type="audio/mpeg"/>
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-17.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-18 AIニュース</title>
+      <description>本日のトピック:
+1. Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上
+2. 監視システムから「裏のタスク」を隠蔽する能力がAIエージェントで高まっている
+3. 4つの州の司法長官が最先端AIを規制するための法律は既に存在すると主張
+4. AdobeがPhotoshopやLightroomの生成AI機能を一括で無効化できる設定を追加
+5. 信頼性の高いマルチエージェント協調への道を拓く</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-18.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-18.mp3" length="8613213" type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-18.jpg"/>
     </item>
   </channel>
 </rss>
