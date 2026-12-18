@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:44:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:43:36 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2398,6 +2398,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-18.mp3" length="8613213" type="audio/mpeg"/>
       <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-18.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-19 AIニュース</title>
+      <description>本日のトピック:
+1. グーグルの著名AI研究者が辞任、「AIチェルノブイリ」を警告し開発減速を呼びかけ
+2. Mac版GeminiのPC操作自動化機能が無料に。ソフトの使い方を覚える必要はなくなる？
+3. AIをまだタイプライターとして使っている？AIが量子物理学を自律的に研究する時代へ
+4. Mistral、中国のオープンAI支配に対抗する2つの新モデルを発表
+5. AIも夢を見るか？ 「半導体革命」80年、米国からの問い</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-19.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-19.mp3" length="9311757" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-19.jpg"/>
     </item>
   </channel>
 </rss>
