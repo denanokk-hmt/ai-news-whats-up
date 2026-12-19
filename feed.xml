@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:43:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:43:32 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2411,6 +2411,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-19.mp3" length="9311757" type="audio/mpeg"/>
       <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-19.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-20 AIニュース</title>
+      <description>本日のトピック:
+1. リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場
+2. AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供
+3. Thinking MachinesがリアルタイムAIモデルの限定プレビューを開始
+4. Googleがより高速で高性能なローエンドAIモデル「Gemini Helium」を発表
+5. 「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-20.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-20.mp3" length="9072069" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-20.jpg"/>
     </item>
   </channel>
 </rss>

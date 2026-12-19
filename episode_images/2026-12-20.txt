@@ -1,0 +1,6 @@
+本日のトピック:
+1. リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場
+2. AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供
+3. Thinking MachinesがリアルタイムAIモデルの限定プレビューを開始
+4. Googleがより高速で高性能なローエンドAIモデル「Gemini Helium」を発表
+5. 「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供
