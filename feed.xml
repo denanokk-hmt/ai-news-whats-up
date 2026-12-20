@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:43:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:40:29 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2424,6 +2424,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-20.mp3" length="9072069" type="audio/mpeg"/>
       <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-20.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-21 AIニュース</title>
+      <description>本日のトピック:
+1. 中国・清華大学の数学者らがOpenAIの「GPT-6.3 Astra」を用いて現代のデジタルシステムの根幹をなす楕円曲線暗号を攻撃する理論的手法を発見したと報告
+2. 「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？
+3. Anthropicが安全性のためAI研究を制限、競合の「足引っ張り」との批判も
+4. サイバーセキュリティのリーダーたちは大丈夫ではない
+5. FAAの内部告発者、AI導入により航空管制官が「混乱し不満を抱いている」と語る</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-21.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-21.mp3" length="6556389" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-21.jpg"/>
     </item>
   </channel>
 </rss>
