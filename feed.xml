@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:40:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:42:02 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2437,6 +2437,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-21.mp3" length="6556389" type="audio/mpeg"/>
       <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-21.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-22 AIニュース</title>
+      <description>本日のトピック:
+1. LLMと意志決定モデルの使い分けの基準
+2. 無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能
+3. AIによる問題解決の落とし穴、50年以上の研究が示す「問題の特定」の重要性
+4. AIでホスティングがまさかの復活？ 「AIインフラ」から考えるITインフラ“次の一手”
+5. 36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-22.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-22.mp3" length="8519277" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-22.jpg"/>
     </item>
   </channel>
 </rss>
