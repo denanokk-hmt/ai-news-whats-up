@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:42:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:44:03 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2450,6 +2450,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-22.mp3" length="8519277" type="audio/mpeg"/>
       <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-22.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-23 AIニュース</title>
+      <description>本日のトピック:
+1. 「AIを安全に制御できるのはこのままだとあと1年」とGoogle DeepMindの研究チーム元リーダーが警告
+2. Anthropicが「AIを使ったAI開発」を制限へ、次期Claude Opusで事前学習に関する研究をブロック
+3. Anthropicだけ利用禁止の「MIT + NO CLAUDEライセンス」が爆誕、AI研究制限への反発でわずか2日で1万5700スターを獲得
+4. 半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催
+5. OpenAIは「perplexity」がAIの速度制限に役立つと考えるが、研究者は死角を指摘</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-23.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-23.mp3" length="9099645" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-23.jpg"/>
     </item>
   </channel>
 </rss>
