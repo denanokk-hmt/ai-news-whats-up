@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:41:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:43:47 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2476,6 +2476,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-24.mp3" length="7391445" type="audio/mpeg"/>
       <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-24.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-25 AIニュース</title>
+      <description>本日のトピック:
+1. 200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間
+2. Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施
+3. AIハッキングの急増に伴い対応能力の限界に達したサイバーセキュリティ企業が顧客の受け入れを拒否する状況に陥っている
+4. Anthropicの内部事情：AIエージェントが主導権を握り、人間がそれに追いつこうとしている
+5. 国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-25.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-25.mp3" length="7502757" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-25.jpg"/>
     </item>
   </channel>
 </rss>
