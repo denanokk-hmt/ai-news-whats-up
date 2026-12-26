@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:46:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:40:12 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2502,6 +2502,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-26.mp3" length="8104509" type="audio/mpeg"/>
       <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-26.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-27 AIニュース</title>
+      <description>本日のトピック:
+1. AIがでっち上げた参考文献が学術論文に大量混入
+2. Microsoft、AIエージェントによるサイバー攻撃の実態を調査
+3. トランプ大統領、懸念を示しつつもAI半導体規制法案に署名へ
+4. 「AIで生まれた余力」、どう再配分するか問題を考える
+5. AIと5分会話するだけで誤った思い込みを捨てる効果</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-27.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-27.mp3" length="6210837" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-27.jpg"/>
     </item>
   </channel>
 </rss>
