@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:40:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:40:53 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2515,6 +2515,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-27.mp3" length="6210837" type="audio/mpeg"/>
       <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-27.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-28 AIニュース</title>
+      <description>本日のトピック:
+1. ユーザーが反発すると安全な医学的助言を放棄するAIチャットボット
+2. AIで開発が速くなっても効果なし？ エンジニアの時間を37％奪う“別の仕事”
+3. 認めていない「AIサービス」を使う社員、注意をしてもやめてくれない どう対応する？
+4. 北朝鮮の仮想通貨ハッキング、AIとソーシャルエンジニアリングを駆使
+5. あなたのAIは好かれたがっている：リーダーにとってAIの「おべっか」が問題な理由</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-28.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-28.mp3" length="6955725" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-28.jpg"/>
     </item>
   </channel>
 </rss>
