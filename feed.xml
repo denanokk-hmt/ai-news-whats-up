@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:40:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:47:02 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2528,6 +2528,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-28.mp3" length="6955725" type="audio/mpeg"/>
       <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-28.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-29 AIニュース</title>
+      <description>本日のトピック:
+1. 日立が目指すフィジカルAIと暗黙知の継承
+2. AI時代におけるインフラエンジニアの役割
+3. AIが1968年のアポロ8号の写真から核実験の閃光を検出
+4. GMがGemini活用の車載AIを提供開始
+5. アジア太平洋地域でAIを活用したサイバー攻撃が急増</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-29.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-29.mp3" length="8001693" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-29.jpg"/>
     </item>
   </channel>
 </rss>
