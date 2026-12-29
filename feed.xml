@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:47:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:41:26 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2541,6 +2541,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-29.mp3" length="8001693" type="audio/mpeg"/>
       <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-29.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-30 AIニュース</title>
+      <description>本日のトピック:
+1. 日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み
+2. 国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え
+3. 2027年に起こる「AIに関する4つのトレンド」を専門家が予想
+4. Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告
+5. ソニーのプライバシーポリシーに「PlayStationのデータを使ってAIをトレーニングする」と明記されていることが判明</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-30.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-30.mp3" length="8252613" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-30.jpg"/>
     </item>
   </channel>
 </rss>
