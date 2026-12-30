@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:41:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:42:45 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2554,6 +2554,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-30.mp3" length="8252613" type="audio/mpeg"/>
       <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-30.jpg"/>
+    </item>
+    <item>
+      <title>2026-12-31 AIニュース</title>
+      <description>本日のトピック:
+1. Googleのテスト環境からGemini 4のコードがコピーされる
+2. AIエージェントの78%が人間の承認なしに機密アクションを実行可能
+3. AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果
+4. 無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応
+5. CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-31.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2026-12-31.mp3" length="8983389" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2026-12-31.jpg"/>
     </item>
   </channel>
 </rss>
