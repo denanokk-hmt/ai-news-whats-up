@@ -13,7 +13,7 @@
       <link>https://denanokk-hmt.github.io/ai-news-whats-up/feed.xml</link>
     </image>
     <language>ja-jp</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:46:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:41:38 +0000</lastBuildDate>
     <itunes:author>hmt</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/cover.jpg"/>
@@ -2580,6 +2580,19 @@
       <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2027-01-01.mp3" length="7515765" type="audio/mpeg"/>
       <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
       <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2027-01-01.jpg"/>
+    </item>
+    <item>
+      <title>2027-01-02 AIニュース</title>
+      <description>本日のトピック:
+1. AIが専門家でも奇妙に感じる数学の証明を考案
+2. イーロン・マスクのSpaceXがGrokの訓練に競合のAIモデルを不正利用したとの報道
+3. NSAが脆弱な暗号アルゴリズムを指名し、緊急の勧告を再確認
+4. タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由
+5. 無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」</description>
+      <guid isPermaLink="false">https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2027-01-02.mp3</guid>
+      <enclosure url="https://denanokk-hmt.github.io/ai-news-whats-up/episodes/2027-01-02.mp3" length="7344189" type="audio/mpeg"/>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+      <itunes:image href="https://denanokk-hmt.github.io/ai-news-whats-up/episode_images/2027-01-02.jpg"/>
     </item>
   </channel>
 </rss>
